@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html dir="rtl">
+<head>
+    <title>اختبار الذكاء الاصطناعي</title>
+    <style>
+        body {
+            background-color: lightgray;
+            text-align: center;
+            font-family: Arial;
+        }
+
+        h1 {
+            color: navy;
+        }
+
+        p {
+            font-size: 20px;
+        }
+
+        button {
+            background-color: blue;
+            color: white;
+            font-size: 18px;
+            padding: 10px;
+        }
+
+        #result {
+            font-size: 24px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+
+    <h1>مشروع عن الذكاء الاصطناعي</h1>
+    <p>الذكاء الاصطناعي يخلي الكمبيوتر يفكر ويتعلم حاجات جديدة.</p>
+    <p>اكتب درجة الاختبار (من 0 الى 100):</p>
+
+    <input type="number" id="score">
+    <br><br>
+    <button onclick="check()">اعرف النتيجة</button>
+
+    <p id="result"></p>
+
+    <script>
+        function check() {
+            var deg = document.getElementById("score").value;
+
+            if (deg >= 50) {
+                document.getElementById("result").innerHTML = "ناجح";
+                document.getElementById("result").style.color = "green";
+            } else {
+                document.getElementById("result").innerHTML = "راسب";
+                document.getElementById("result").style.color = "red";
+            }
+        }
+    </script>
+
+</body>
+</html>
